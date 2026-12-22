@@ -5,12 +5,12 @@
 
 ## Overview
 
-Welcome to the repository of the [PandaSet](https://pandaset.org/ "Pandaset Official Website") Devkit.
+Welcome to the repository of the [PandaSet](https://pandaset.scale.com/ "Pandaset Official Website") Devkit.
 
 ## Dataset
 ### Download
 
-To download the dataset, please visit the official [PandaSet](https://pandaset.org/ "Pandaset Official Website") webpage and sign up through the form.
+To download the dataset, please visit the official [PandaSet](https://pandaset.scale.com/ "Pandaset Official Website") webpage and sign up through the form.
 You will then be forwarded to a page with download links to the raw data and annotations.
 
 ### Unpack
